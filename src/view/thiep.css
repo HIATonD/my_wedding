@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Be+Vietnam+Pro:wght@300;500&display=swap");
+.tc {
+  --cocoa: #4a3226;
+  --milk: #ede6dd;
+  --white: #fffdfa;
+  --sand: #c4a889;
+  max-width: 440px;
+  margin: 0 auto;
+  background: var(--white);
+  color: var(--cocoa);
+  font:
+    300 15px/1.7 "Be Vietnam Pro",
+    sans-serif;
+  text-align: center;
+}
+.tc * {
+  box-sizing: border-box;
+  margin: 0;
+}
+.tc h1,
+.tc h2,
+.tc h3,
+.tc .num {
+  font-family: Fraunces, serif;
+  font-weight: 300;
+}
+.tc h1 {
+  font-size: 52px;
+  line-height: 1.15;
+}
+.tc h2 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+.tc h3 {
+  font-size: 22px;
+  font-weight: 500;
+}
+.tc section {
+  padding: 56px 28px;
+}
+.tc section h2 {
+  font-weight: bold;
+}
+.tc .dark {
+  background: var(--cocoa);
+  color: var(--milk);
+}
+.tc .soft {
+  background: var(--milk);
+}
+.tc .photo {
+  background: var(--sand) center/cover;
+  width: 100%;
+}
+.tc .arch {
+  aspect-ratio: 3/4;
+  border-radius: 220px 220px 0 0;
+  margin-bottom: 28px;
+}
+.tc .two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  white-space: pre-line;
+}
+.tc .cal {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin: 16px 0 28px;
+}
+.tc .cal span {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+.tc .cal .on {
+  background: var(--cocoa);
+  color: var(--white);
+  font-weight: 500;
+}
+.tc .count {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.tc .num {
+  font-size: 34px;
+  display: block;
+}
+.tc .event {
+  padding: 24px 0;
+  border-top: 1px solid var(--sand);
+}
+.tc .gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.tc .gallery .photo {
+  aspect-ratio: 3/4;
+}
+.tc .gallery .photo:first-child {
+  grid-column: span 2;
+  aspect-ratio: 4/3;
+}
+.tc button,
+.tc a.btn,
+.tc input,
+.tc select {
+  font: inherit;
+  padding: 11px 20px;
+  border-radius: 4px;
+  border: 1px solid currentColor;
+}
+.tc button,
+.tc a.btn {
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 12px;
+}
+.tc input,
+.tc select {
+  width: 100%;
+  margin-bottom: 10px;
+  background: var(--white);
+  color: #4a3226;
+}
+.tc :focus-visible {
+  outline: 2px solid var(--sand);
+  outline-offset: 2px;
+}
+.tc button,
+.tc a.btn {
+  transition: transform 0.15s;
+}
+.tc button:active,
+.tc a.btn:active {
+  transform: scale(0.94);
+}
+.tc .spark {
+  position: fixed;
+  width: 9px;
+  height: 9px;
+  border-radius: 50% 0;
+  background: var(--sand);
+  pointer-events: none;
+  z-index: 20;
+  animation: fly 0.9s ease-out forwards;
+}
+@keyframes fly {
+  to {
+    transform: translate(var(--x), var(--y)) rotate(240deg);
+    opacity: 0;
+  }
+}
+.tc .sound {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 15;
+  background: var(--cocoa);
+  color: var(--white);
+}
+.tc .story {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 14px;
+  text-align: left;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+.tc .story h3 {
+  white-space: nowrap;
+}
+.tc .dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.tc .dots i {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--sand);
+}
+.tc .gallery .photo {
+  cursor: zoom-in;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.tc .light {
+  position: fixed;
+  inset: 0;
+  z-index: 18;
+  background: #2a1c15ee;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  cursor: zoom-out;
+}
+.tc .light .photo {
+  max-width: 420px;
+  aspect-ratio: 3/4;
+  max-height: 85vh;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tc .spark {
+    display: none;
+  }
+}
+.tc .intro {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
