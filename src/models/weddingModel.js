@@ -11,7 +11,7 @@ export const DATA = {
   events: [
     {
       name: "Lễ vu quy",
-      time: "08:00",
+      time: "09:00",
       place: "Tư gia nhà trai",
       address: "Tổ 32, Khu phố Thạch Long, xã Kim Long, Tp.Hồ Chí Minh",
     },
@@ -26,10 +26,10 @@ export const DATA = {
   story: [
     [
       "10-2026",
-      "Lần đầu gặp nhau tại một quán cà phê nhỏ. đi cùng bạn thì gặp nhau.",
+      "Trong một buổi cafe, tôi đi chung với đám bạn thời cấp 3, và tình cờ gặp cổ. Hai bên ngỏ lời làm quen, và chúng tôi bắt đầu trò chuyện với nhau.❤️, chỉ vì lỡ cụng đầu nhau🤣😂",
     ],
-    ["11-2026", "Chuyến đi biển đầu tiên của hai đứa."],
-    ["12-2026", "Anh ngỏ lời, em gật đầu."],
+    ["11-2026", "Chuyến đi biển đầu tiên của hai đứa, do cổ ngỏ lời🤣😂, tổ chức sinh nhật cho cổ, và tôi cũng ngỏ lời với cổ.❤️"],
+    ["12-2026", "Cổ ngỏ ý, bật đèn xanh, và cái gì đến nó cũng đến, chúng tôi chính thức là một cặp đôi.❤️"],
   ],
   dress: ["#4a3226", "#c4a889", "#ede6dd", "#ffffff"],
   bank: { name: "MBBank", number: "0337703026", owner: "TRAN TON" },
